@@ -1,0 +1,113 @@
+.confirmation-page {
+  min-height: calc(100vh - 3.5rem);
+  background-color: #f8f8f8;
+  padding: 2.5rem 2rem;
+}
+
+.confirmation-page__container {
+  max-width: 62rem;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 2.5rem;
+  box-shadow: 0 0.0625rem 0.25rem rgba(0, 0, 0, 0.06);
+}
+
+.confirmation-page__title {
+  font-size: 1.375rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 0.625rem;
+}
+
+.confirmation-page__message {
+  font-size: 0.875rem;
+  color: #555555;
+  margin: 0 0 2rem;
+  line-height: 1.5;
+}
+
+.confirmation-page__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.confirmation-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 13rem;
+}
+
+.confirmation-item__image {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.confirmation-item__name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.confirmation-item__price {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.confirmation-item__qty {
+  font-size: 0.75rem;
+  color: #777777;
+  margin: 0;
+}
+
+.confirmation-item__description {
+  font-size: 0.75rem;
+  color: #777777;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.confirmation-page__total {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 0.0625rem solid #e0e0e0;
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.confirmation-page__total-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #555555;
+}
+
+.confirmation-page__total-value {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.confirmation-page__continue-btn {
+  margin-top: 1.5rem;
+  padding: 0.75rem 2rem;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background-color 0.2s ease;
+}
+
+.confirmation-page__continue-btn:hover {
+  background-color: #333333;
+}

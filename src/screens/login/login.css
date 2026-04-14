@@ -1,0 +1,133 @@
+/* ──────────────────────────────────────────
+   Login Page – matches XD prototype
+   Full-screen furniture bg image
+   Dark semi-transparent card on the right
+────────────────────────────────────────── */
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  position: relative;
+  background-image: url('https://images.unsplash.com/photo-1618220179428-22790b461013?w=1600&h=900&fit=crop&q=80');
+  background-size: cover;
+  background-position: center left;
+  background-repeat: no-repeat;
+}
+
+.login-page__spacer {
+  /* Left side background area */
+}
+
+.login-page__card {
+  position: relative;
+  z-index: 1;
+  background-color: rgba(15, 15, 15, 0.87);
+  padding: 3rem 2.75rem;
+  width: 22rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.login-page__brand {
+  text-align: center;
+  margin-bottom: 2.25rem;
+}
+
+.login-page__brand-name {
+  font-size: 2.125rem;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.18em;
+  margin: 0;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.login-page__brand-sub {
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: #cccccc;
+  letter-spacing: 0.35em;
+  margin: 0.3125rem 0 0;
+  text-transform: uppercase;
+}
+
+.login-page__form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.login-page__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4375rem;
+}
+
+.login-page__label {
+  font-size: 0.8125rem;
+  color: #c8c8c8;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+.login-page__input {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 0.0625rem solid rgba(255, 255, 255, 0.2);
+  border-radius: 0;
+  color: #ffffff;
+  font-size: 0.875rem;
+  padding: 0.6875rem 0.875rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+  width: 100%;
+}
+
+.login-page__input:focus {
+  border-color: rgba(255, 255, 255, 0.55);
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.login-page__input::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.login-page__error {
+  font-size: 0.75rem;
+  color: #ff6b6b;
+  margin: 0;
+  text-align: center;
+  padding: 0.25rem 0;
+}
+
+.login-page__form-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.25rem;
+}
+
+.login-page__submit-btn {
+  padding: 0.6875rem 2rem;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  cursor: pointer;
+  font-family: inherit;
+  text-transform: uppercase;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.login-page__submit-btn:hover:not(:disabled) {
+  background-color: #e8e8e8;
+}
+
+.login-page__submit-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}

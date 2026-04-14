@@ -1,0 +1,114 @@
+{
+  "couches": [
+    {
+      "id": 1,
+      "name": "Wood Single Sofa Set - 3 Sets",
+      "price": 26990,
+      "category": "couches",
+      "guarantee": 2,
+      "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 2,
+      "name": "2 Seater Couch",
+      "price": 32990,
+      "category": "couches",
+      "guarantee": 1,
+      "image": "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 3,
+      "name": "3 Seater Yellow Sofa Set",
+      "price": 42990,
+      "category": "couches",
+      "guarantee": 3,
+      "image": "https://images.unsplash.com/photo-1567538096621-38d2284b23ff?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 4,
+      "name": "White Cushion with Pillows",
+      "price": 21990,
+      "category": "couches",
+      "guarantee": 2,
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 5,
+      "name": "3 + 2 Couch and Sofa Set Orange",
+      "price": 36990,
+      "category": "couches",
+      "guarantee": 1,
+      "image": "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 6,
+      "name": "2 Seater Flat Back",
+      "price": 16980,
+      "category": "couches",
+      "guarantee": 1,
+      "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    }
+  ],
+  "chairs": [
+    {
+      "id": 7,
+      "name": "Reception Chairs",
+      "price": 8500,
+      "category": "chairs",
+      "guarantee": 2,
+      "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 8,
+      "name": "Nordic Dining Chair",
+      "price": 5990,
+      "category": "chairs",
+      "guarantee": 1,
+      "image": "https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 9,
+      "name": "Accent Armchair",
+      "price": 12490,
+      "category": "chairs",
+      "guarantee": 2,
+      "image": "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 10,
+      "name": "Rocking Lounge Chair",
+      "price": 9800,
+      "category": "chairs",
+      "guarantee": 3,
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 11,
+      "name": "Velvet Club Chair",
+      "price": 14200,
+      "category": "chairs",
+      "guarantee": 1,
+      "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    },
+    {
+      "id": 12,
+      "name": "Ergonomic Work Chair",
+      "price": 11990,
+      "category": "chairs",
+      "guarantee": 2,
+      "image": "https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=400&h=280&fit=crop",
+      "description": "Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem ipsum has been the industry's standard dummy text ever since the 1500s."
+    }
+  ]
+}
